@@ -23,6 +23,19 @@ register item.
   for the steps (`p-plan:Step`, `p-plan:isStepOfPlan`, `p-plan:isPrecededBy`). An individual
   activity records the plan it followed with PROV's qualified association
   (`prov:qualifiedAssociation` / `prov:hadPlan`).
+- **Generic workflow classes**, which keep a workflow, its execution and its executor apart:
+  `acttype:WorkflowPlan` (a `prov:Plan`, and so a `prov:Entity`), the reusable description of a
+  workflow that can be run; `acttype:WorkflowRun` (a `prov:Activity`), one execution of a
+  workflow as a whole; and `acttype:WorkflowRunner` (a `prov:Agent`), the engine or platform that
+  executes runs. They are not registered activity types, so runs typed with them are not
+  register items. In a trace:
+
+  | Role | Type | Linked by |
+  |---|---|---|
+  | Workflow | `acttype:WorkflowPlan`; its steps `p-plan:Step` (`p-plan:isStepOfPlan`) | the run's `prov:qualifiedAssociation` / `prov:hadPlan` |
+  | Run | `acttype:WorkflowRun` | — |
+  | Runner | `acttype:WorkflowRunner`, usually also `prov:SoftwareAgent` | the run's `prov:wasAssociatedWith` and `prov:qualifiedAssociation` / `prov:agent` |
+  | Each step of the run | the registered activity type of what it does | `dcterms:isPartOf` the run; `p-plan:correspondsToStep` its step of the plan |
 
 ## Profiling this block further
 

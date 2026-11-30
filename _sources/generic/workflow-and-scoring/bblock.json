@@ -1,6 +1,6 @@
 {
   "name": "Workflow and scoring",
-  "abstract": "Workflow runs and scoring or classification activities used in the model-of-models and workflow examples.",
+  "abstract": "Scoring, classification, validation and export activities used in the model-of-models and workflow examples. Workflow runs are typed with acttype:WorkflowRun.",
   "highlighted": true,
   "status": "under-development",
   "dateTimeAddition": "2026-11-23T00:00:00Z",
