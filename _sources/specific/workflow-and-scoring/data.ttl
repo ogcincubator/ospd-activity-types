@@ -15,7 +15,7 @@ ospd:aganitha-drought-classification a skos:Concept,
     skos:definition "Assigns a drought severity class to each administrative unit (mandal) from its composite drought index value, using class thresholds."@en ;
     skos:editorialNote "Definition drafted on 26 Nov 2026 from the label and data of the example step; to be confirmed by the contributor."@en ;
     skos:inScheme ospd-specific:workflow-and-scoring ;
-    skos:note "Contributed to OSPD 2026 by Aganitha (bblocks-openscience aganitha-ndvi examples); defined here (decision of 26 Nov 2026). No tool-neutral generic parent yet: open question. Evidence in dcterms:source."@en ;
+    skos:note "Contributed to OSPD 2026 by Aganitha (bblocks-openscience aganitha-drought examples, formerly aganitha-ndvi); defined here (decision of 26 Nov 2026). No tool-neutral generic parent yet: open question. Evidence in dcterms:source."@en ;
     skos:prefLabel "Drought severity classification"@en ;
     skos:topConceptOf ospd-specific:workflow-and-scoring ;
     rim:itemClass acttype:activityTypeItemClass ;
@@ -31,7 +31,7 @@ ospd:aganitha-index-normalisation a skos:Concept,
     skos:definition "Normalises an indicator against its reference extremes over a reference period, as for the vegetation condition index (VCI) from NDVI and the soil moisture deficit index (SMDI)."@en ;
     skos:editorialNote "Definition drafted on 26 Nov 2026 from the label and data of the example step; to be confirmed by the contributor."@en ;
     skos:inScheme ospd-specific:workflow-and-scoring ;
-    skos:note "Contributed to OSPD 2026 by Aganitha (bblocks-openscience aganitha-ndvi examples); defined here (decision of 26 Nov 2026). No tool-neutral generic parent yet: open question. Evidence in dcterms:source."@en ;
+    skos:note "Contributed to OSPD 2026 by Aganitha (bblocks-openscience aganitha-drought examples, formerly aganitha-ndvi); defined here (decision of 26 Nov 2026). No tool-neutral generic parent yet: open question. Evidence in dcterms:source."@en ;
     skos:prefLabel "Indicator normalisation"@en ;
     skos:topConceptOf ospd-specific:workflow-and-scoring ;
     rim:itemClass acttype:activityTypeItemClass ;
