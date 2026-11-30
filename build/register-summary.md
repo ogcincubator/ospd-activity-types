@@ -95,7 +95,7 @@ Operations and tests on vector geometries: buffers, hulls, envelopes, set operat
 
 **Type:** model
 
-Workflow runs and scoring or classification activities used in the model-of-models and workflow examples.
+Scoring, classification, validation and export activities used in the model-of-models and workflow examples. Workflow runs are typed with acttype:WorkflowRun.
 
 ### `ogc.register.ospd.profiles.st-ml-activity-types` — SpatioTemporal ML Activity Types Profile
 

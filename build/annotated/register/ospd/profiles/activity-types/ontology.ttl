@@ -5,6 +5,24 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix rim: <https://w3id.org/ogc/rim/> .
 
+acttype:WorkflowPlan a owl:Class ;
+    rdfs:label "Workflow plan" ;
+    rdfs:comment "A reusable description of a workflow: the steps to carry out and their order. A prov:Plan, and therefore a prov:Entity: the workflow that can be run, not an execution of it. A step-level plan may be described with P-Plan (p-plan:Plan, p-plan:Step)." ;
+    rdfs:isDefinedBy acttype: ;
+    rdfs:subClassOf prov:Plan .
+
+acttype:WorkflowRun a owl:Class ;
+    rdfs:label "Workflow run" ;
+    rdfs:comment "One execution of a workflow, as a whole. Its steps are themselves activities, typed by registered activity types and dcterms:isPartOf the run; the run follows an acttype:WorkflowPlan (prov:qualifiedAssociation / prov:hadPlan) and is executed by an acttype:WorkflowRunner (prov:wasAssociatedWith)." ;
+    rdfs:isDefinedBy acttype: ;
+    rdfs:subClassOf prov:Activity .
+
+acttype:WorkflowRunner a owl:Class ;
+    rdfs:label "Workflow runner" ;
+    rdfs:comment "An agent that executes workflow runs, such as a workflow engine, a processing back end or an execution platform. Usually also a prov:SoftwareAgent." ;
+    rdfs:isDefinedBy acttype: ;
+    rdfs:subClassOf prov:Agent .
+
 acttype:activityTypeItemClass a rim:RegisterItemClass ;
     dct:description "The register item class of every item in an activity type register. Items of this class must be acttype:ActivityType instances, directly or through a sub-class." ;
     dct:title "Activity type" ;

@@ -3,7 +3,7 @@
 {
   "itemIdentifier": "ogc.register.ospd.generic.workflow-and-scoring",
   "name": "Workflow and scoring",
-  "abstract": "Workflow runs and scoring or classification activities used in the model-of-models and workflow examples.",
+  "abstract": "Scoring, classification, validation and export activities used in the model-of-models and workflow examples. Workflow runs are typed with acttype:WorkflowRun.",
   "highlighted": true,
   "status": "under-development",
   "dateTimeAddition": "2026-11-23T00:00:00Z",
@@ -42,11 +42,11 @@
   "dependsOn": [
     "ogc.register.ospd.core"
   ],
-  "dateOfLastChange": "2026-11-27",
+  "dateOfLastChange": "2026-11-30",
   "sourceFiles": "https://ogcincubator.github.io/ospd-activity-types/_sources/generic/workflow-and-scoring/",
   "validationPassed": true,
   "testOutputs": "https://github.com/ogcincubator/ospd-activity-types/blob/main/build/tests/register/ospd/generic/workflow-and-scoring/",
-  "description": "# Workflow and scoring\n\nWorkflow runs and scoring or classification activities used in the model-of-models and workflow examples.\n\nThis family has 6 generic activity types. It is a profile of the OSPD Activity Types Register block\n(`ogc.register.ospd.core`) and its data resource (`data.ttl`) is uploaded to the OSPD Prez instance when the register is built.\n\n## Activity types\n\n- [Catalog export](https://w3id.org/ogc/ospd/activity-type/catalog-export) (`catalog-export`)\n- [Composite index calculation](https://w3id.org/ogc/ospd/activity-type/index-composition) (`index-composition`)\n- [Input validation](https://w3id.org/ogc/ospd/activity-type/input-validation) (`input-validation`)\n- [Scoring and progress tracking](https://w3id.org/ogc/ospd/activity-type/ScoringAndProgressTracking) (`ScoringAndProgressTracking`)\n- [Weighted scoring and classification](https://w3id.org/ogc/ospd/activity-type/WeightedScoringAndClassification) (`WeightedScoringAndClassification`)\n- [Workflow](https://w3id.org/ogc/ospd/activity-type/workflow) (`workflow`)\n",
+  "description": "# Workflow and scoring\n\nScoring, classification, validation and export activities used in the model-of-models and workflow examples. Workflow runs themselves are typed with the generic class `acttype:WorkflowRun` of the activity type register profile, not with a type of this family.\n\nThis family has 5 generic activity types, and one superseded type. It is a profile of the OSPD Activity Types Register block\n(`ogc.register.ospd.core`) and its data resource (`data.ttl`) is uploaded to the OSPD Prez instance when the register is built.\n\n## Activity types\n\n- [Catalog export](https://w3id.org/ogc/ospd/activity-type/catalog-export) (`catalog-export`)\n- [Composite index calculation](https://w3id.org/ogc/ospd/activity-type/index-composition) (`index-composition`)\n- [Input validation](https://w3id.org/ogc/ospd/activity-type/input-validation) (`input-validation`)\n- [Scoring and progress tracking](https://w3id.org/ogc/ospd/activity-type/ScoringAndProgressTracking) (`ScoringAndProgressTracking`)\n- [Weighted scoring and classification](https://w3id.org/ogc/ospd/activity-type/WeightedScoringAndClassification) (`WeightedScoringAndClassification`)\n\n## Superseded\n\n- [Workflow run (superseded)](https://w3id.org/ogc/ospd/activity-type/workflow) (`workflow`): replaced by `acttype:WorkflowRun` (30 Nov 2026). Its former label, \"Workflow\", and definition described the workflow that can be run (a plan, an entity) while the type was used for its executions (activities). Type a run with `acttype:WorkflowRun`, its plan with `acttype:WorkflowPlan` and its executor with `acttype:WorkflowRunner`.\n",
   "examples": [
     {
       "title": "Catalog export",
