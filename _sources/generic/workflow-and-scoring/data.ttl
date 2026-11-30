@@ -1,3 +1,4 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix acttype: <https://w3id.org/ogc/rim/activity-type/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix ospd: <https://w3id.org/ogc/ospd/activity-type/> .
@@ -68,15 +69,18 @@ ospd:input-validation a skos:Concept,
 ospd:workflow a skos:Concept,
         acttype:ActivityType ;
     rdfs:subClassOf acttype:ActivityType ;
-    skos:definition "Orchestrates several activities, each consuming the outputs of earlier ones, as one executable whole. One execution of it is a workflow run."@en ;
+    owl:deprecated true ;
+    dcterms:isReplacedBy acttype:WorkflowRun ;
+    skos:definition "Superseded by acttype:WorkflowRun: one execution of a workflow as a whole, whose steps are activities of their own types."@en ;
+    skos:historyNote "Until 30 Nov 2026 labelled \"Workflow\" and defined as \"Orchestrates several activities, each consuming the outputs of earlier ones, as one executable whole. One execution of it is a workflow run.\" That label and definition described the workflow (a plan, which is an entity) while the type was used for its executions (activities)."@en ;
+    skos:changeNote "30 Nov 2026: superseded by the generic workflow classes of the activity type register profile, which keep the workflow (acttype:WorkflowPlan, a prov:Plan), its execution (acttype:WorkflowRun, a prov:Activity) and its executor (acttype:WorkflowRunner, a prov:Agent) apart. Type a workflow run with acttype:WorkflowRun, and record the plan it followed with prov:qualifiedAssociation / prov:hadPlan."@en ;
     skos:inScheme <https://w3id.org/ogc/ospd/activity-type/families/workflow-and-scoring> ;
     skos:note "Proposed generic type, introduced to give specific types a parent; not derived from a source definition."@en ;
-    skos:prefLabel "Workflow"@en ;
-    skos:topConceptOf <https://w3id.org/ogc/ospd/activity-type/families/workflow-and-scoring> ;
+    skos:prefLabel "Workflow run (superseded)"@en ;
     rim:itemClass acttype:activityTypeItemClass ;
     rim:objectIdentifier "https://w3id.org/ogc/ospd/activity-type/workflow"^^xsd:anyURI ;
     rim:publicationStatus rim:published ;
-    rim:validityStatus rim:valid .
+    rim:validityStatus rim:invalid .
 
 ospd:index-composition a skos:Concept,
         acttype:ActivityType ;
@@ -99,10 +103,9 @@ ospd:index-composition a skos:Concept,
     rim:validityStatus rim:valid .
 
 <https://w3id.org/ogc/ospd/activity-type/families/workflow-and-scoring> a skos:ConceptScheme ;
-    skos:definition "Workflow runs and scoring or classification activities used in the model-of-models and workflow examples."@en ;
+    skos:definition "Scoring, classification, validation and export activities used in the model-of-models and workflow examples. Workflow runs themselves are typed with acttype:WorkflowRun."@en ;
     skos:hasTopConcept ospd:catalog-export,
         ospd:index-composition,
-        ospd:input-validation,
-        ospd:workflow ;
+        ospd:input-validation ;
     skos:prefLabel "Workflow and scoring"@en .
 
