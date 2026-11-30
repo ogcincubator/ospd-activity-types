@@ -20,7 +20,7 @@ examples:
               skos:definition "Computes the standardised precipitation index (SPI): precipitation accumulated over a period, transformed to a standard normal variable against its reference distribution."@en ;
               skos:editorialNote "Definition drafted on 26 Nov 2026 from the label and data of the example step; to be confirmed by the contributor."@en ;
               skos:inScheme ospd-specific:ml-and-statistical-modeling ;
-              skos:note "Contributed to OSPD 2026 by Aganitha (bblocks-openscience aganitha-ndvi examples); defined here (decision of 26 Nov 2026). No tool-neutral generic parent yet: open question. Evidence in dcterms:source."@en ;
+              skos:note "Contributed to OSPD 2026 by Aganitha (bblocks-openscience aganitha-drought examples, formerly aganitha-ndvi); defined here (decision of 26 Nov 2026). No tool-neutral generic parent yet: open question. Evidence in dcterms:source."@en ;
               skos:prefLabel "Standardised precipitation index"@en ;
               skos:topConceptOf ospd-specific:ml-and-statistical-modeling ;
               rim:itemClass acttype:activityTypeItemClass ;
